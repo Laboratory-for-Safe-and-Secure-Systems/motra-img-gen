@@ -1,0 +1,23 @@
+# METABEGIN
+# X-Env-Layer-Name: motra-images
+# X-Env-Layer-Category: motra
+# X-Env-Layer-Desc: Installs the poetry package manager into our default image, required for some of our Tools.
+# X-Env-Layer-Requires: motra-docker,motra
+# X-Env-VarPrefix: motra
+# X-Env-Layer-Version: 1.0.0
+#
+# X-Env-Var-images_location: "/opt/motra/MOTRA_Images"
+# X-Env-Var-images_location-Desc: Installation location for the MOTRA images modules
+# X-Env-Var-images_location-Required: n
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - jq
+     - curl
+     - python3
+     - python3-venv
+   customize-hooks:
+    - |-
+      set -u
+      chroot $1 git clone --depth=1 https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-images.git $IGconf_motra_images_location

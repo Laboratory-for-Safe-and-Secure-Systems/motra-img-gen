@@ -1,0 +1,18 @@
+# METABEGIN
+# X-Env-Layer-Name: motra-docker
+# X-Env-Layer-Category: motra
+# X-Env-Layer-Desc: Installation target to get container tools and docker support.
+# X-Env-Layer-Requires: rpi-user-credentials,docker-debian-trixie
+# X-Env-VarPrefix: motra
+# X-Env-Layer-Version: 1.0.0
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - nmap
+     - tree
+     - jq
+     - python3
+     - wget
+     - curl
+     - ca-certificates

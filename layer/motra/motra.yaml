@@ -1,0 +1,40 @@
+# METABEGIN
+# X-Env-Layer-Name: motra
+# X-Env-Layer-Category: motra
+# X-Env-Layer-Desc: Installs the default apt packages, required for the tesbed.
+# X-Env-Layer-Requires: rpi-user-credentials,locale-base
+# X-Env-VarPrefix: motra
+# X-Env-Layer-Version: 1.0.0
+#
+# X-Env-VarRequires: IGconf_locale_timezone,
+#  IGconf_locale_default,
+#  IGconf_locale_keyboard_layout,
+#  IGconf_locale_keyboard_keymap
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - git 
+     - nmap
+     - vim
+     - git
+     - tree
+     - jq
+     - python3
+     - htop
+     - btop
+     - wget
+     - curl
+     - ca-certificates
+     - tmux
+     - less
+     - man
+     - openssl
+     - openssh-client
+     - psmisc
+     - tealdeer
+   customize-hooks:
+    - chroot $1 tldr --update
+    - install -o root -g root -m 0755 $LAYER_HOOKS/motra/first-boot.service $1/etc/systemd/system/
+    - install -o root -g root -m 0755 $LAYER_HOOKS/motra/provisioning-setup.sh $1/usr/local/bin/
+    - $BDEBSTRAP_HOOKS/enable-units "$1" first-boot.service

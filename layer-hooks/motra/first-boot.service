@@ -1,0 +1,25 @@
+[Unit]
+Description=Initial Device Setup Script
+Before=systemd-user-sessions.service
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=!/var/lib/my-device-setup.done
+
+[Service]
+Type=oneshot
+# The script to execute
+ExecStart=/usr/local/bin/provisioning-setup.sh
+ExecStartPost=/usr/bin/touch /var/lib/my-device-setup.done
+Environment=SYSTEMD_LOG_LEVEL=debug
+StandardOutput=file:/var/lib/my-device-setup.log
+StandardError=file:/var/lib/my-device-setup.err
+
+
+
+# Keep the service as "active" even after the script exits (useful for debugging)
+RemainAfterExit=yes
+# Ensure it has root privileges
+User=root
+
+[Install]
+WantedBy=multi-user.target

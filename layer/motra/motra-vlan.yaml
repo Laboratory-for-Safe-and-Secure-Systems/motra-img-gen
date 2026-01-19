@@ -1,0 +1,15 @@
+# METABEGIN
+# X-Env-Layer-Name: motra-vlan
+# X-Env-Layer-Category: motra
+# X-Env-Layer-Desc: Installs the default apt packages, required for the tesbed.
+# X-Env-VarPrefix: motra
+# X-Env-Layer-Version: 1.0.0
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - vlan
+     - bridge-utils
+     - iproute2
+     - tcpdump
+     - netplan.io

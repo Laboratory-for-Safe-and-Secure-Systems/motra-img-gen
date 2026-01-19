@@ -1,0 +1,13 @@
+# METABEGIN
+# X-Env-Layer-Name: motra-suite
+# X-Env-Layer-Desc: Custom base for Motra from Debian Trixie
+# X-Env-Layer-Category: suite
+# X-Env-Layer-Version: 1.0.0
+# X-Env-Layer-Requires: debian-trixie-arm64-multi,
+#  rpi-debian-trixie,
+#  rpi-misc-utils,
+#  rpi-essential-base,
+#  rpi-misc-skel,
+#  rpi-user-credentials
+# METAEND
+---

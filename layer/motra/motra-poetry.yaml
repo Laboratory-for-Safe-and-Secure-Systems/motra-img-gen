@@ -1,0 +1,35 @@
+# METABEGIN
+# X-Env-Layer-Name: motra-poetry
+# X-Env-Layer-Category: motra
+# X-Env-Layer-Desc: Installs the poetry package manager into our default image, required for some of our Tools.
+# X-Env-Layer-Requires: rpi-user-credentials
+# X-Env-VarPrefix: motra
+# X-Env-Layer-Version: 1.0.0
+#
+#
+# X-Env-Var-poetry_home: "/opt/poetry"
+# X-Env-Var-poetry_home-Desc: Default location, for the package manager installaion.
+# X-Env-Var-poetry_home-Required: n
+#
+# X-Env-Var-poetry_cache: "/opt/poetry-cache"
+# X-Env-Var-poetry_cache-Desc: Override for the poetry cache location
+# X-Env-Var-poetry_cache-Required: n
+#
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - jq
+     - curl
+     - python3
+     - python3-venv
+   customize-hooks:
+    - |-
+      set -u
+      export POETRY_CACHE_DIR=$IGconf_motra_poetry_cache 
+      chroot $1 mkdir -p $IGconf_motra_poetry_home
+      chroot $1 mkdir -p $IGconf_motra_poetry_cache
+      chroot $1 python3 -m venv $IGconf_motra_poetry_home
+      chroot $1 $IGconf_motra_poetry_home/bin/pip install poetry==2.1.2
+      chroot $1 $IGconf_motra_poetry_home/bin/poetry --version
+      chroot $1 chown $IGconf_device_user1:$IGconf_device_user1 $IGconf_motra_poetry_home

@@ -1,0 +1,24 @@
+# METABEGIN
+# X-Env-Layer-Name: motra-netplan
+# X-Env-Layer-Category: motra
+# X-Env-Layer-Desc: Installation target to get container tools and docker support.
+# X-Env-Layer-Requires: systemd-min
+# X-Env-Layer-Conflicts: systemd-net-min
+# X-Env-VarPrefix: motranet
+# X-Env-Layer-Version: 1.0.0
+#
+# X-Env-Var-active_config: "trusted-it-client.yaml"
+# X-Env-Var-active_config-Desc: Selector which netplan configuration to load
+# X-Env-Var-active_config-Required: n
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - netplan.io
+     - systemd-resolved
+   customize-hooks:
+     - $BDEBSTRAP_HOOKS/enable-units "$1" systemd-networkd
+     - $BDEBSTRAP_HOOKS/enable-units "$1" systemd-resolved
+     - mkdir -p $1/etc/systemd/network
+     - mkdir -p $1/etc/netplan/available
+     - cp $LAYER_HOOKS/motra/$IGconf_motranet_active_config $1/etc/netplan/default.yaml

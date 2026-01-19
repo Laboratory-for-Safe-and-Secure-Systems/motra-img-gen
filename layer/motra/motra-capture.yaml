@@ -1,0 +1,35 @@
+# METABEGIN
+# X-Env-Layer-Name: motra-capture
+# X-Env-Layer-Category: motra
+# X-Env-Layer-Desc: Installs the motra capture toolkit locally for running attacks on testbed targets.
+# X-Env-Layer-Requires: motra-docker,motra,motra-poetry
+# X-Env-VarPrefix: motra
+# X-Env-Layer-Version: 1.0.0
+#
+# X-Env-Var-capture_location: "/opt/motra/MOTRA_Capture"
+# X-Env-Var-capture_location-Desc: Installation location for the MOTRA images modules
+# X-Env-Var-capture_location-Required: n
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - jq
+     - curl
+     - python3
+     - python3-venv
+   customize-hooks:
+    - |-
+      set -u
+      mkdir -p $IGconf_motra_capture_location
+      cd MOTRA-Capture
+
+      if [ -d ".git" ]; then
+          echo "Cache hit: Updating existing repository..."
+          git remote set-url origin https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-capture.git
+          git fetch origin
+          git reset --hard origin/main    # Overrides local changes with repo state
+          git clean -fdx                  # CRITICAL: Removes cached build artifacts/leftovers
+      else
+          echo "Cache miss: Cloning fresh..."
+          git clone https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-capture .
+      fi
