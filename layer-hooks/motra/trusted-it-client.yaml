@@ -1,0 +1,18 @@
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    eth0:
+      dhcp4: yes
+      addresses:
+       - 192.168.10.100/24
+  vlans:
+    vlan99:
+      id: 99
+      link: eth0
+      dhcp4: no
+      addresses:
+       - 192.168.99.11/24
+      dhcp4-overrides:
+        use-routes: false
+        use-dns: false

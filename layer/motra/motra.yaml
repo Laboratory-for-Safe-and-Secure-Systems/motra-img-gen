@@ -35,6 +35,6 @@
      - tealdeer
    customize-hooks:
     - chroot $1 tldr --update
-    - install -o root -g root -m 0755 $LAYER_HOOKS/motra/first-boot.service $1/etc/systemd/system/
-    - install -o root -g root -m 0755 $LAYER_HOOKS/motra/provisioning-setup.sh $1/usr/local/bin/
+    - install -o root -g root -m 0755 $SRCROOT/layer-hooks/motra/first-boot.service $1/etc/systemd/system/
+    - install -o root -g root -m 0755 $SRCROOT/layer-hooks//motra/provisioning-setup.sh $1/usr/local/bin/
     - $BDEBSTRAP_HOOKS/enable-units "$1" first-boot.service

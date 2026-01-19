@@ -20,7 +20,7 @@ layer:
   # images: motra-images
   # setups: motra-setups
   # playbook: motra-playbook
-  capture: motra-capture
+  # capture: motra-capture
   vlan: motra-vlan
   netplan: motra-netplan
   ssh: openssh-server

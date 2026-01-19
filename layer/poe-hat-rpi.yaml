@@ -15,4 +15,4 @@
    customize-hooks:
     - |-
       set -u
-      chroot $1 git clone --depth=1 https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-capture.git $IGconf_motra_capture_location
+      # chroot $1 git clone --depth=1 https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-capture.git $IGconf_motra_capture_location

@@ -21,4 +21,4 @@
      - $BDEBSTRAP_HOOKS/enable-units "$1" systemd-resolved
      - mkdir -p $1/etc/systemd/network
      - mkdir -p $1/etc/netplan/available
-     - cp $LAYER_HOOKS/motra/$IGconf_motranet_active_config $1/etc/netplan/default.yaml
+     - cp $SRCROOT/layer-hooks/motra/$IGconf_motranet_active_config $1/etc/netplan/default.yaml
