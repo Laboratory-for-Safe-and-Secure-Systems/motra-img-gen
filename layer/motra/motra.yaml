@@ -33,6 +33,7 @@
      - openssh-client
      - psmisc
      - tealdeer
+     - minicom
    customize-hooks:
     - chroot $1 tldr --update
     - install -o root -g root -m 0755 $SRCROOT/layer-hooks/motra/first-boot.service $1/etc/systemd/system/
