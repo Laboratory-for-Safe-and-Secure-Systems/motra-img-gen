@@ -7,11 +7,11 @@
 # X-Env-Layer-Version: 1.0.0
 #
 #
-# X-Env-Var-poetry_home: "/opt/poetry"
+# X-Env-Var-poetry_home: /opt/poetry
 # X-Env-Var-poetry_home-Desc: Default location, for the package manager installaion.
 # X-Env-Var-poetry_home-Required: n
 #
-# X-Env-Var-poetry_cache: "/opt/poetry-cache"
+# X-Env-Var-poetry_cache: /opt/poetry-cache
 # X-Env-Var-poetry_cache-Desc: Override for the poetry cache location
 # X-Env-Var-poetry_cache-Required: n
 #
