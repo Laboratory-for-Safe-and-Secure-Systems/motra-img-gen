@@ -1,0 +1,16 @@
+[Unit]
+Description=Show the configured addresses on i2c bus displays
+Before=systemd-user-sessions.service
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/showip.sh
+
+# Keep the service as "active" even after the script exits (useful for debugging)
+RemainAfterExit=no
+User=root
+
+[Install]
+WantedBy=multi-user.target

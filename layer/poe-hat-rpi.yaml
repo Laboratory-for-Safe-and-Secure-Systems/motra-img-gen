@@ -12,7 +12,11 @@
      - python3
      - python3-rpi.gpio
      - python3-smbus
+     - python3-pil
+     - python3-pil.imagetk
+     - python3-willow
+     - python3-numpy
    customize-hooks:
-    - |-
-      set -u
-      # chroot $1 git clone --depth=1 https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-capture.git $IGconf_motra_capture_location
+     - install -o root -g root -m 0600 $SRCROOT/layer-hooks/motra/waveshare.service $1/etc/systemd/system/
+     - install -o root -g root -m 0755 $SRCROOT/layer-hooks//motra/showip.sh $1/usr/local/bin/
+     - $BDEBSTRAP_HOOKS/enable-units "$1" waveshare.service
