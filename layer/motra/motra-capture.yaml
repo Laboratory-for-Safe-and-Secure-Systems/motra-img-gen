@@ -6,7 +6,7 @@
 # X-Env-VarPrefix: motra
 # X-Env-Layer-Version: 1.0.0
 #
-# X-Env-Var-capture_location: "/opt/motra/MOTRA_Capture"
+# X-Env-Var-capture_location: /opt/motra/MOTRA_Capture
 # X-Env-Var-capture_location-Desc: Installation location for the MOTRA images modules
 # X-Env-Var-capture_location-Required: n
 # METAEND
@@ -20,8 +20,8 @@
    customize-hooks:
     - |-
       set -u
-      mkdir -p $IGconf_motra_capture_location
-      cd MOTRA-Capture
+      mkdir -p ${1}${IGconf_motra_capture_location}
+      cd ${1}${IGconf_motra_capture_location}
 
       if [ -d ".git" ]; then
           echo "Cache hit: Updating existing repository..."

@@ -6,7 +6,7 @@
 # X-Env-VarPrefix: motra
 # X-Env-Layer-Version: 1.0.0
 #
-# X-Env-Var-playbook_location: "/opt/motra/MOTRA_Playbook"
+# X-Env-Var-playbook_location: /opt/motra/MOTRA_Playbook
 # X-Env-Var-playbook_location-Desc: Installation location for the MOTRA images modules
 # X-Env-Var-playbook_location-Required: n
 # METAEND
@@ -17,7 +17,22 @@
      - curl
      - python3
      - python3-venv
+     - tmux
+     - git 
+     - curl
    customize-hooks:
     - |-
       set -u
-      chroot $1 git clone --depth=1 https://github.com/Laboratory-for-Safe-and-Secure-Systems/MOTRA-Playbook.git $IGconf_motra_playbook_location
+      mkdir -p ${1}${IGconf_motra_playbook_location}
+      cd ${1}${IGconf_motra_playbook_location}
+
+      if [ -d ".git" ]; then
+          echo "Cache hit: Updating existing repository..."
+          git remote set-url origin https://github.com/Laboratory-for-Safe-and-Secure-Systems/MOTRA-Playbook.git
+          git fetch origin
+          git reset --hard origin/main    # Overrides local changes with repo state
+          git clean -fdx                  # CRITICAL: Removes cached build artifacts/leftovers
+      else
+          echo "Cache miss: Cloning fresh..."
+          git clone https://github.com/Laboratory-for-Safe-and-Secure-Systems/MOTRA-Playbook.git .
+      fi

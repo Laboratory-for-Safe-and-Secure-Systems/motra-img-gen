@@ -1,0 +1,35 @@
+# METABEGIN
+# X-Env-Layer-Name: motra-setups
+# X-Env-Layer-Category: motra
+# X-Env-Layer-Desc: Installs the poetry package manager into our default image, required for some of our Tools.
+# X-Env-Layer-Requires: motra-docker,motra
+# X-Env-VarPrefix: motra
+# X-Env-Layer-Version: 1.0.0
+#
+# X-Env-Var-setups_location: /opt/motra/MOTRA_Setups
+# X-Env-Var-setups_location-Desc: Installation location for the MOTRA setups modules
+# X-Env-Var-setups_location-Required: n
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - jq
+     - curl
+     - python3
+     - python3-venv
+   customize-hooks:
+    - |-
+      set -u
+      mkdir -p ${1}${IGconf_motra_setups_location}
+      cd ${1}${IGconf_motra_setups_location}
+
+      if [ -d ".git" ]; then
+          echo "Cache hit: Updating existing repository..."
+          git remote set-url origin https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-setups.git
+          git fetch origin
+          git reset --hard origin/main  
+          git clean -fdx
+      else
+          echo "Cache miss: Cloning fresh..."
+          git clone https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-setups .
+      fi

@@ -6,7 +6,7 @@
 # X-Env-VarPrefix: motra
 # X-Env-Layer-Version: 1.0.0
 #
-# X-Env-Var-images_location: "/opt/motra/MOTRA_Images"
+# X-Env-Var-images_location: /opt/motra/MOTRA_Images
 # X-Env-Var-images_location-Desc: Installation location for the MOTRA images modules
 # X-Env-Var-images_location-Required: n
 # METAEND
@@ -20,4 +20,16 @@
    customize-hooks:
     - |-
       set -u
-      chroot $1 git clone --depth=1 https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-images.git $IGconf_motra_images_location
+      mkdir -p ${1}${IGconf_motra_images_location}
+      cd ${1}${IGconf_motra_images_location}
+
+      if [ -d ".git" ]; then
+          echo "Cache hit: Updating existing repository..."
+          git remote set-url origin https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-images.git
+          git fetch origin
+          git reset --hard origin/main    # Overrides local changes with repo state
+          git clean -fdx                  # CRITICAL: Removes cached build artifacts/leftovers
+      else
+          echo "Cache miss: Cloning fresh..."
+          git clone https://github.com/Laboratory-for-Safe-and-Secure-Systems/motra-images .
+      fi
