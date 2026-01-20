@@ -2,29 +2,10 @@
 # http://rptl.io/configtxt
 # Some settings may impact device functionality. See link above for details
 
-# Uncomment some or all of these to enable the optional hardware interfaces
+dtparam=i2c_vc=on
 #dtparam=i2c_arm=on
-dtparam=i2s=on
-#dtparam=spi=on
-
-# Enable audio (loads snd_bcm2835)
-#dtparam=audio=on
-
-# Additional overlays and parameters are documented
-# /boot/firmware/overlays/README
-
-# Automatically load overlays for detected cameras
-#camera_auto_detect=1
-
-# Automatically load overlays for detected DSI displays
-#display_auto_detect=1
-
-# Automatically load initramfs files, if found
+dtparam=audio=off
 auto_initramfs=1
-
-# Enable DRM VC4 V3D driver
-dtoverlay=vc4-kms-v3d
-max_framebuffers=2
 
 # Don't have the firmware create an initial video= setting in cmdline.txt.
 # Use the kernel's default instead.
@@ -44,6 +25,11 @@ enable_uart=1
 
 [pi4]
 enable_uart=1
+disable_splash=1
+boot_delay=0
+dtoverlay=disable-bt
+dtoverlay=disable-wifi
+dtparam=audio=off
 
 [cm4]
 # Enable host mode on the 2711 built-in XHCI USB controller.

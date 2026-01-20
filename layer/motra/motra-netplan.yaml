@@ -7,7 +7,7 @@
 # X-Env-VarPrefix: motranet
 # X-Env-Layer-Version: 1.0.0
 #
-# X-Env-Var-active_config: "trusted-it-client.yaml"
+# X-Env-Var-active_config: trusted-it-client.yaml
 # X-Env-Var-active_config-Desc: Selector which netplan configuration to load
 # X-Env-Var-active_config-Required: n
 # METAEND
@@ -17,8 +17,10 @@
      - netplan.io
      - systemd-resolved
    customize-hooks:
-     - $BDEBSTRAP_HOOKS/enable-units "$1" systemd-networkd
-     - $BDEBSTRAP_HOOKS/enable-units "$1" systemd-resolved
      - mkdir -p $1/etc/systemd/network
      - mkdir -p $1/etc/netplan/available
-     - cp $SRCROOT/layer-hooks/motra/$IGconf_motranet_active_config $1/etc/netplan/default.yaml
+     - install -o root -g root -m 0600 $SRCROOT/layer-hooks/motra/* $1/etc/netplan/available/
+     - install -o root -g root -m 0600  $SRCROOT/layer-hooks/motra/$IGconf_motranet_active_config $1/etc/netplan/default.yaml
+     - $BDEBSTRAP_HOOKS/enable-units "$1" systemd-networkd
+     - $BDEBSTRAP_HOOKS/enable-units "$1" systemd-resolved
+  

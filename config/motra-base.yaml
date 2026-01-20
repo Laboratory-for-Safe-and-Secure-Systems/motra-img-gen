@@ -17,10 +17,10 @@ image:
 layer:
   base: motra-suite
   default: motra
-  # images: motra-images
-  # setups: motra-setups
-  # playbook: motra-playbook
-  # capture: motra-capture
+  images: motra-images
+  setups: motra-setups
+  playbook: motra-playbook
+  capture: motra-capture
   vlan: motra-vlan
   netplan: motra-netplan
   ssh: openssh-server

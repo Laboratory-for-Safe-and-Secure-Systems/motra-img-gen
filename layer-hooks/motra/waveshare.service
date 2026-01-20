@@ -1,7 +1,7 @@
 [Unit]
 Description=Show the configured addresses on i2c bus displays
 Before=systemd-user-sessions.service
-Wants=network-online.target
+Requires=network-online.target
 After=network-online.target
 
 [Service]
