@@ -5,8 +5,10 @@ Requires=network-online.target
 After=network-online.target
 
 [Service]
-Type=oneshot
+Type=simple
 ExecStart=/usr/local/bin/showip.sh
+StandardOutput=syslog
+StandardError=syslog
 
 # Keep the service as "active" even after the script exits (useful for debugging)
 RemainAfterExit=no
