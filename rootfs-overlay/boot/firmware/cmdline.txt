@@ -1,1 +1,1 @@
-console=ttyAMA0,115200 console=tty1 root=UUID=24c41278-f841-4c52-a85b-1068a56fcdbb fsck.repair=yes rootwait modprobe.blacklist=bcm2835_codec,bcm2835_v4l2,bcm2835_ispsnd_bcm2835,rpi-hevc-dec,videodev,snd_bcm2835
+console=serial0,115200 console=tty1 root=ROOTDEV fsck.repair=yes rootwait modprobe.blacklist=bcm2835_codec,bcm2835_v4l2,bcm2835_ispsnd_bcm2835,rpi-hevc-dec,videodev,snd_bcm2835
