@@ -13,10 +13,6 @@
 # METAEND
 ---
  mmdebstrap:
-   setup-hooks:
-    - echo ${USER1}
-   essential-hooks:
-    - echo ${USER1}
    packages:
      - git 
      - nmap
