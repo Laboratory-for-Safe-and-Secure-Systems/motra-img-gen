@@ -9,7 +9,8 @@
 # X-Env-VarRequires: IGconf_locale_timezone,
 #  IGconf_locale_default,
 #  IGconf_locale_keyboard_layout,
-#  IGconf_locale_keyboard_keymap
+#  IGconf_locale_keyboard_keymap,
+#  IGconf_device_user1
 # METAEND
 ---
  mmdebstrap:

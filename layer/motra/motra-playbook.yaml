@@ -5,6 +5,7 @@
 # X-Env-Layer-Requires: motra-docker,motra,motra-poetry
 # X-Env-VarPrefix: motra
 # X-Env-Layer-Version: 1.0.0
+# X-Env-VarRequires: IGconf_device_user1
 #
 # X-Env-Var-playbook_location: /opt/motra/MOTRA_Playbook
 # X-Env-Var-playbook_location-Desc: Installation location for the MOTRA images modules
@@ -36,3 +37,5 @@
           echo "Cache miss: Cloning fresh..."
           git clone https://github.com/Laboratory-for-Safe-and-Secure-Systems/MOTRA-Playbook.git .
       fi
+
+      chroot $1 chown -R $IGconf_device_user1:$IGconf_device_user1 ${IGconf_motra_playbook_location}
