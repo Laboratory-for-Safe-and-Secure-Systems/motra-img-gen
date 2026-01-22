@@ -47,8 +47,7 @@
     - install -o root -g root -m 0755 $SRCROOT/layer-hooks/motra/provisioning-setup.sh $1/usr/local/bin/
     - $BDEBSTRAP_HOOKS/enable-units "$1" first-boot.service
     # mask bluetooth and hdmi per default
-    # - ln -sf /dev/null $1/etc/systemd/system/bluetooth.service
-    - ln -sf /dev/null $1/etc/systemd/system/containerd.service
+    - ln -sf /dev/null $1/etc/systemd/system/bluetooth.service
     - |-
       cat <<- EOF > $1/home/${IGconf_device_user1}/.inputrc
       echo "\C-h": backward-kill-word
