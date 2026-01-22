@@ -46,5 +46,5 @@
     - ln -sf /dev/null $1/etc/systemd/system/bluetooth.service
     - |-
       cat <<- EOF > $1/home/${IGconf_device_user1}/.inputrc
-      echo "\C-h": backward-kill-word
+      "\C-h": backward-kill-word
       EOF
