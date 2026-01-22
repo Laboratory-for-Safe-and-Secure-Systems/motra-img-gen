@@ -5,6 +5,7 @@
 # X-Env-Layer-Requires: rpi-user-credentials
 # X-Env-VarPrefix: motra
 # X-Env-Layer-Version: 1.0.0
+# X-Env-VarRequires: IGconf_device_user1
 #
 #
 # X-Env-Var-poetry_home: /opt/poetry
@@ -27,6 +28,7 @@
     - |-
       set -u
       export POETRY_CACHE_DIR=$IGconf_motra_poetry_cache 
+      export XDG_CACHE_HOME=${IGconf_device_user1}/.cache
       chroot $1 mkdir -p $IGconf_motra_poetry_home
       chroot $1 mkdir -p $IGconf_motra_poetry_cache
       chroot $1 python3 -m venv $IGconf_motra_poetry_home
