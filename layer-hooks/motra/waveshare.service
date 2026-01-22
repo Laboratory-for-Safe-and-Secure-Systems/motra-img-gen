@@ -7,8 +7,8 @@ After=network-online.target
 [Service]
 Type=simple
 ExecStart=/usr/local/bin/showip.sh
-StandardOutput=syslog
-StandardError=syslog
+StandardOutput=journal
+StandardError=journal
 
 # Keep the service as "active" even after the script exits (useful for debugging)
 RemainAfterExit=no
