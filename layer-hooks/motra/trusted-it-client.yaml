@@ -9,6 +9,8 @@ network:
       routes:
       - to: default
         via: 10.10.10.254
+      nameservers:
+        addresses: [ 8.8.8.8, 8.8.4.4 ]
   vlans:
     vlan99:
       id: 99
