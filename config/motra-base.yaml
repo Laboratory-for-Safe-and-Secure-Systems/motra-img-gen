@@ -24,8 +24,12 @@ layer:
   capture: motra-capture
   vlan: motra-vlan
   netplan: motra-netplan
+  # this will add around 16GB:
+  # seclists: seclists
+  seclists: seclists-lite
   ssh: openssh-server
-  smbus: poe-hat-rpi
+  smbus: poehatrpi
+  motraBuilder: builder
 
 docker:
   trust_user1: y
