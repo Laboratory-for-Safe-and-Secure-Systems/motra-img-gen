@@ -1,0 +1,36 @@
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    end0:
+      dhcp4: yes
+      routes:
+       - to: default
+         via: 10.10.20.1
+      nameservers:
+        addresses: [ 8.8.8.8, 8.8.4.4 ]
+  vlans:
+    vlan20:
+      id: 20
+      link: end0
+      dhcp4: no
+      addresses:
+       - 10.10.20.105/24
+    vlan30:
+      id: 30
+      link: end0
+      dhcp4: no
+      addresses:
+       - 10.10.30.105/24
+      dhcp4-overrides:
+        use-routes: false
+        use-dns: false
+    vlan99:
+      id: 99
+      link: end0
+      dhcp4: no
+      addresses:
+       - 192.168.99.11/24
+      dhcp4-overrides:
+        use-routes: false
+        use-dns: false
