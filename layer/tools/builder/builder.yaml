@@ -1,0 +1,26 @@
+# METABEGIN
+# X-Env-Layer-Name: builder
+# X-Env-Layer-Category: tools
+# X-Env-Layer-Desc: Installs some custom skripts and tools to build MOTRA containers and setups
+# X-Env-Layer-Requires: 
+# X-Env-VarPrefix: buildtools
+# X-Env-Layer-Version: 1.0
+# X-Env-VarRequires: IGconf_device_user1
+#
+# X-Env-Var-assetdir: ${DIRECTORY}
+# X-Env-Var-assetdir-Desc: Layer specific asset directory
+# X-Env-Var-assetdir-Required: n
+# X-Env-Var-assetdir-Valid: string
+# X-Env-Var-assetdir-Set: y
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - python3
+   customize-hooks:
+     - |-
+        set -u
+        PY_VER=$(chroot "$1" python3 -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')
+        SITE_PACK="/home/${IGconf_device_user1}/.local/lib/python${PY_VER}/site-packages"
+        chroot $1 mkdir -p $SITE_PACK
+        install -m 0755 ${IGconf_buildtools_assetdir}/*.py ${1}/${SITE_PACK}
