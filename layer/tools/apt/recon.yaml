@@ -1,0 +1,27 @@
+# METABEGIN
+# X-Env-Layer-Name: exploit
+# X-Env-Layer-Category: dev
+# X-Env-Layer-Desc: A collection of available recon and exploitation tools for the MOTRA development setup.
+# X-Env-Layer-Requires: 
+# X-Env-VarPrefix: dev
+# X-Env-Layer-Version: 1.0
+# METAEND
+---
+mmdebstrap:
+  packages:
+    # --- Network Security & Recon ---
+    - netdiscover
+    - gobuster
+    - dnsrecon
+    - ffuf
+    - bettercap
+    - whatweb
+    - darkstat
+    - hydra
+    - dsniff
+    - ettercap-common
+    - ssh-audit
+    - john
+    - sslscan
+    - nmap
+    - ndiff

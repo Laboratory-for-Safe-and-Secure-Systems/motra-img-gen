@@ -1,0 +1,34 @@
+# METABEGIN
+# X-Env-Layer-Name: networking
+# X-Env-Layer-Category: tools
+# X-Env-Layer-Desc: A selection of networking tools for the MOTRA development setup
+# X-Env-Layer-Requires: 
+# X-Env-VarPrefix: tools
+# X-Env-Layer-Version: 1.0
+# METAEND
+---
+mmdebstrap:
+  packages:
+    # --- Networking Utilities ---
+    - iperf
+    - iperf3
+    - ncat
+    - netcat-openbsd
+    - net-tools
+    - socat
+    - tcpdump
+    - inetutils-telnet
+    - traceroute
+    - netstat-nat
+    - arping
+    - arptables
+    - iptables
+    - bind9-dnsutils
+    - ethtool
+    - iproute2
+    - iputils-ping
+    - mtr
+    - ngrep
+    - ethstatus
+    - libpcap0.8
+    - libpcap0.8-dev

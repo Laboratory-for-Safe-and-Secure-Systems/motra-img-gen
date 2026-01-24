@@ -1,0 +1,16 @@
+# METABEGIN
+# X-Env-Layer-Name: database
+# X-Env-Layer-Category: tools
+# X-Env-Layer-Desc: A selection of database clients for the MOTRA development setup
+# X-Env-Layer-Requires: 
+# X-Env-VarPrefix: tools
+# X-Env-Layer-Version: 1.0
+# METAEND
+---
+mmdebstrap:
+  packages:
+    # --- Database Clients ---
+    - mycli
+    - ldap-utils
+    - redis-tools
+    - postgresql-client

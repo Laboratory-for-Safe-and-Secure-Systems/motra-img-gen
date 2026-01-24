@@ -1,0 +1,12 @@
+# METABEGIN
+# X-Env-Layer-Name: perf
+# X-Env-Layer-Category: tools
+# X-Env-Layer-Desc: Linux perf tools for capturing performance monitoring units 
+# X-Env-Layer-Requires: 
+# X-Env-VarPrefix: tools
+# X-Env-Layer-Version: 1.0
+# METAEND
+---
+mmdebstrap:
+  packages:
+    - linux-perf
