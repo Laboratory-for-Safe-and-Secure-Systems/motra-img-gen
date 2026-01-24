@@ -1,0 +1,18 @@
+[Unit]
+Description=Initial Device Setup Script
+Before=systemd-user-sessions.service
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=!/var/lib/motra-device-setup.done
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'exec /usr/local/bin/provisioning-setup.sh 2>&1 | tee -a /var/log/first-boot.log'
+ExecStartPost=/usr/bin/touch /var/lib/motra-device-setup.done
+# Environment=SYSTEMD_LOG_LEVEL=debug
+
+RemainAfterExit=yes
+User=root
+
+[Install]
+WantedBy=multi-user.target

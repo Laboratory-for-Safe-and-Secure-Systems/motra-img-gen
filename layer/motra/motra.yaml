@@ -6,6 +6,12 @@
 # X-Env-VarPrefix: motra
 # X-Env-Layer-Version: 1.0.0
 #
+# X-Env-Var-assetdir: ${DIRECTORY}
+# X-Env-Var-assetdir-Desc: Layer specific asset directory
+# X-Env-Var-assetdir-Required: n
+# X-Env-Var-assetdir-Valid: string
+# X-Env-Var-assetdir-Set: y
+#
 # X-Env-VarRequires: IGconf_locale_timezone,
 #  IGconf_locale_default,
 #  IGconf_locale_keyboard_layout,
@@ -39,13 +45,13 @@
      - traceroute
      - lrzsz
    customize-hooks:
-    # - chroot $1 tldr --update
-    - install -o root -g root -m 0600 $SRCROOT/layer-hooks/motra/first-boot.service $1/etc/systemd/system/
-    - install -o root -g root -m 0755 $SRCROOT/layer-hooks/motra/provisioning-setup.sh $1/usr/local/bin/
-    - $BDEBSTRAP_HOOKS/enable-units "$1" first-boot.service
-    # mask bluetooth and hdmi per default
-    - ln -sf /dev/null $1/etc/systemd/system/bluetooth.service
-    - |-
-      cat <<- EOF > $1/home/${IGconf_device_user1}/.inputrc
-      "\C-h": backward-kill-word
-      EOF
+     # - chroot $1 tldr --update
+     - install -o root -g root -m 0600 ${IGconf_motra_assetdir}/bootstrap/first-boot.service $1/etc/systemd/system/
+     - install -o root -g root -m 0755 ${IGconf_motra_assetdir}/bootstrap/provisioning-setup.sh $1/usr/local/bin/
+     - $BDEBSTRAP_HOOKS/enable-units "$1" first-boot.service
+     # mask bluetooth and hdmi per default
+     - ln -sf /dev/null $1/etc/systemd/system/bluetooth.service
+     - |-
+       cat <<- EOF > $1/home/${IGconf_device_user1}/.inputrc
+       "\C-h": backward-kill-word
+       EOF
