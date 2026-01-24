@@ -1,0 +1,4 @@
+To install all seclists use poetry and gitman:
+
+> poetry install
+> poetry run gitman install

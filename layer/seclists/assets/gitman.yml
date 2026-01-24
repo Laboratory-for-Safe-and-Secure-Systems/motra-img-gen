@@ -1,0 +1,49 @@
+location: .gitman
+sources:
+  - repo: https://github.com/brannondorsey/naive-hashcat.git
+    name: naive-hashcat
+    rev: master
+    type: git
+    params: --depth 1
+    links:
+      - source: dicts
+        target: rockyou
+    scripts:
+      - curl -L -o dicts/rockyou.txt https://github.com/brannondorsey/naive-hashcat/releases/download/data/rockyou.txt
+  - repo: https://github.com/danielmiessler/SecLists
+    name: SecLists
+    rev: master
+    type: git
+    params: --depth 1
+    links:
+      - target: dmiessler-SecLists
+  - repo: https://github.com/rapid7/metasploit-framework.git
+    name: metasploit-wordlists
+    rev: master
+    type: git
+    params: --depth 1
+    sparse_paths:
+      - "data/wordlists/"
+  - repo: https://github.com/DragonJAR/Security-Wordlist.git
+    name: DJAR-wordlist
+    rev: main
+    type: git
+    params: --depth 1
+    links:
+      - target: Security-Wordlist
+  - repo: https://github.com/random-robbie/bruteforce-lists
+    name: randrob-brutelists
+    rev: master
+    type: git
+    params: --depth 1
+    links:
+      - target: bruteforce-lists
+
+groups:
+  - name: seclists
+    members: 
+      - SecLists
+      # - metasploit-wordlists
+      - DJAR-wordlist
+      - randrob-brutelists
+      - naive-hashcat

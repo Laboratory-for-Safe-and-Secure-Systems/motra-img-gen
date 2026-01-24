@@ -1,0 +1,34 @@
+# METABEGIN
+# X-Env-Layer-Name: seclists
+# X-Env-Layer-Category: motra
+# X-Env-Layer-Desc: Installs custom scripts and a comprehensive suite of network/security tools for MOTRA devices
+# X-Env-Layer-Requires: motra-poetry
+# X-Env-VarPrefix: seclist
+# X-Env-Layer-Conflicts: seclists-lite
+# X-Env-Layer-Version: 1.1.0
+# X-Env-VarRequires: IGconf_motra_poetry_home
+#
+# X-Env-Var-assetdir: ${DIRECTORY}
+# X-Env-Var-assetdir-Desc: Layer specific asset directory
+# X-Env-Var-assetdir-Required: n
+# X-Env-Var-assetdir-Valid: string
+# X-Env-Var-assetdir-Set: y
+#
+# X-Env-Var-seclists_home: /opt/SecLists
+# X-Env-Var-seclists_home-Desc: Installation location for a collection of pentesting seclists
+# X-Env-Var-seclists_home-Required: n
+# METAEND
+---
+mmdebstrap:
+  packages:
+    # --- Python Base ---
+    - python3
+  customize-hooks:
+    - |-
+      set -u
+      mkdir -p ${1}${IGconf_seclist_seclists_home}
+      cd ${1}${IGconf_seclist_seclists_home}
+      install -m 0755 ${IGconf_seclist_assetdir}/assets/* ${1}${IGconf_seclist_seclists_home}
+      chroot $1 $IGconf_motra_poetry_home/bin/poetry install --directory=${IGconf_seclist_seclists_home}
+      chroot $1 $IGconf_motra_poetry_home/bin/poetry run --directory=${IGconf_seclist_seclists_home} gitman install
+      
