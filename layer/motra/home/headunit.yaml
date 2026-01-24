@@ -1,0 +1,12 @@
+services:
+  headunit-dashboard:
+    container_name: "headunit-dashboard"
+    hostname: "headunit-dashboard"
+    image: dashboard:latest
+    restart: on-failure:5
+    environment:
+      - SERVER_URI=opc.tcp://${PLC_IP}:4842/KRITIS3M/
+    build:
+      context: ${IMAGE_REPO_URL}#main:opcua/dashboard/python-opcua-asyncio/latest
+    ports:
+      - "8050:8050"
