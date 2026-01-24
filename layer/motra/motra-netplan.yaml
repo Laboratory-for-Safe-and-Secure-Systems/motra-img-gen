@@ -5,7 +5,8 @@
 # X-Env-Layer-Requires: systemd-min
 # X-Env-Layer-Conflicts: systemd-net-min
 # X-Env-VarPrefix: motranet
-# X-Env-Layer-Version: 1.0.0
+# X-Env-Layer-Version: 1.0
+# X-Env-VarRequires: IGconf_motra_assetdir
 #
 # X-Env-Var-active_config: trusted-it-client.yaml
 # X-Env-Var-active_config-Desc: Selector which netplan configuration to load
@@ -19,8 +20,8 @@
    customize-hooks:
      - mkdir -p $1/etc/systemd/network
      - mkdir -p $1/etc/netplan/available
-     - install -o root -g root -m 0600 $SRCROOT/layer-hooks/motra/* $1/etc/netplan/available/
-     - install -o root -g root -m 0600  $SRCROOT/layer-hooks/motra/$IGconf_motranet_active_config $1/etc/netplan/default.yaml
+     - install -o root -g root -m 0600 ${IGconf_motra_assetdir}/netplan/* $1/etc/netplan/available/
+     - install -o root -g root -m 0600  ${IGconf_motra_assetdir}/netplan/$IGconf_motranet_active_config $1/etc/netplan/default.yaml
      - $BDEBSTRAP_HOOKS/enable-units "$1" systemd-networkd
      - $BDEBSTRAP_HOOKS/enable-units "$1" systemd-resolved
   
