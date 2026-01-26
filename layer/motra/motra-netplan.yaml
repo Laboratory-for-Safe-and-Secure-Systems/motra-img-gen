@@ -8,7 +8,7 @@
 # X-Env-Layer-Version: 1.0
 # X-Env-VarRequires: IGconf_motra_assetdir
 #
-# X-Env-Var-active_config: trusted-it-client.yaml
+# X-Env-Var-active_config: generic-it-client.yaml
 # X-Env-Var-active_config-Desc: Selector which netplan configuration to load
 # X-Env-Var-active_config-Required: n
 # METAEND
