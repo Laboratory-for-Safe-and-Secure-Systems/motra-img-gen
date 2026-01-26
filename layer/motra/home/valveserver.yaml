@@ -2,7 +2,7 @@ services:
   valve-server:
     container_name: "valve-server"
     hostname: "valve-server"
-    image: node-server:latest
+    image: valve-server:latest
     pull_policy: build
     healthcheck:
       test: ["CMD-SHELL", "nc -z localhost 4840 || exit 1"]
@@ -20,4 +20,4 @@ services:
         companion_context: ${META}/companion-specifications
         configuration_context: ${META}/server-configuration
     ports:
-      - "4841:4840"
+      - "4840:4840"

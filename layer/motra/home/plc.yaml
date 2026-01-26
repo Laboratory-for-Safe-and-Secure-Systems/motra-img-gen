@@ -2,7 +2,7 @@ services:
   plc-server:
     container_name: "plc-server"
     hostname: "plc-server"
-    image: node-server:latest
+    image: plc-server:latest
     pull_policy: build
     healthcheck:
       test: ["CMD-SHELL", "nc -z localhost 4840 || exit 1"]
@@ -20,7 +20,7 @@ services:
         companion_context: ${META}/companion-specifications
         configuration_context: ${META}/server-configuration
     ports:
-      - "4842:4840"
+      - "4840:4840"
     networks:
       - plc-net
   plc-historian:
@@ -50,11 +50,11 @@ services:
     environment:
       - PS_URI=opc.tcp://plc-server:4840
       - LSS_URI=opc.tcp://${WATER_SENSOR_SERVER_IP}:4840
-      - VS_URI=opc.tcp://${VALVE_SERVER_IP}:4841
+      - VS_URI=opc.tcp://${VALVE_SERVER_IP}:4840
     build:
       context: ${REF}opcua/plc-logic/python-opcua-asyncio/latest
       additional_contexts:
-        container_context: ${REF}opcua/historian/python-opcua-asyncio/latest
+        container_context: ${REF}opcua/plc-logic/python-opcua-asyncio/latest
     networks:
       - plc-net
     depends_on:

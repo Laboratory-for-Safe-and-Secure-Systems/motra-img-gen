@@ -11,7 +11,7 @@ locale:
 
 image:
   layer: image-rpios
-  name: motra-deb-13
+  name: motra-dashboard-13
   boot_part_size: 200%
   root_part_size: 400%
 
