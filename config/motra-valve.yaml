@@ -1,0 +1,38 @@
+device:
+  layer: rpi4
+  user1: motra
+  user1pass: "NotG0nA!"
+
+locale:
+  default: en_US.UTF-8
+  keyboard_keymap: us
+  keyboard_layout: "English (US)"
+  timezone: Europe/Berlin
+
+image:
+  layer: image-rpios
+  name: motra-valve-13
+  boot_part_size: 200%
+  root_part_size: 400%
+
+layer:
+  base: motra-suite
+  default: motra
+  images: motra-images
+  setups: motra-setups
+  # playbook: motra-playbook
+  # capture: motra-capture
+  vlan: motra-vlan
+  netplan: motra-netplan
+  # this will add around 16GB:
+  # seclists: seclists
+  seclists: seclists-lite
+  ssh: openssh-server
+  smbus: poehatrpi
+  motraBuilder: builder
+
+docker:
+  trust_user1: y
+
+motranet:
+  active_config: valveserver.yaml

@@ -35,4 +35,4 @@ docker:
   trust_user1: y
 
 motranet:
-  active_config: untrusted-ot-client.yaml
+  active_config: generic-ot-client.yaml
