@@ -2,6 +2,7 @@ device:
   layer: rpi4
   user1: motra
   user1pass: "NotG0nA!"
+  hostname: "levelsensor"
 
 locale:
   default: en_US.UTF-8
