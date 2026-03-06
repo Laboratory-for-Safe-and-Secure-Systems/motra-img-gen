@@ -1,0 +1,12 @@
+# METABEGIN
+# X-Env-Layer-Name: deb_package
+# X-Env-Layer-Category: tools
+# X-Env-Layer-Desc: packaged version of equivs for generating new packages
+# X-Env-Layer-Requires: 
+# X-Env-VarPrefix: tools
+# X-Env-Layer-Version: 1.0
+# METAEND
+---
+mmdebstrap:
+  packages:
+    - equivs
