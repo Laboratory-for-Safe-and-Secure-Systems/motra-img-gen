@@ -22,7 +22,7 @@ layer:
   images: motra-images
   setups: motra-setups
   # playbook: motra-playbook
-  # capture: motra-capture
+  capture: motra-capture # we need capture in this case, to setup the client
   vlan: motra-vlan
   netplan: motra-netplan
   # this will add around 16GB:

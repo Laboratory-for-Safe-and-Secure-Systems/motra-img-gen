@@ -2,9 +2,14 @@
 
 echo "Starting first time setup ..."
 
+# enable lingering for the default user
+echo "enable lingering for default user"
+loginctl enable-linger 1000
+
 echo "Generating network configuration ..."
 netplan generate
 netplan apply
+
 
 echo "Resizing file system ..."
 

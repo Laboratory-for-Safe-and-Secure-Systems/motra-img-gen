@@ -19,6 +19,9 @@
      - python3
      - python3-venv
      - pipx
+     # libpam creates a default folder within /run/user/..
+     # required for setting up lingering
+     - libpam-systemd
    customize-hooks:
     - |-
       set -u

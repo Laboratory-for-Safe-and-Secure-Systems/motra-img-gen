@@ -50,10 +50,11 @@
      - install -o root -g root -m 0755 ${IGconf_motra_assetdir}/bootstrap/provisioning-setup.sh $1/usr/local/bin/
      - $BDEBSTRAP_HOOKS/enable-units "$1" first-boot.service
      # install files into home
-     - install -m 0755 ${IGconf_motra_assetdir}/home/.env $1/home/${IGconf_device_user1}/
-     - install -m 0755 ${IGconf_motra_assetdir}/home/* $1/home/${IGconf_device_user1}/
+     - install -o 1000 -g 1000 -m 0755 ${IGconf_motra_assetdir}/home/.env $1/home/${IGconf_device_user1}/
+     - install -o 1000 -g 1000 -m 0755 ${IGconf_motra_assetdir}/home/* $1/home/${IGconf_device_user1}/
      # mask bluetooth and hdmi per default
      - ln -sf /dev/null $1/etc/systemd/system/bluetooth.service
+     - chroot $1 chown -R 1000:1000 /home/${IGconf_device_user1}/
      - |-
        cat <<- EOF > $1/home/${IGconf_device_user1}/.inputrc
        "\C-h": backward-kill-word
