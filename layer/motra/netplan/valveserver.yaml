@@ -6,18 +6,5 @@ network:
       dhcp4: yes
       addresses:
        - 10.10.10.103/24
-      routes:
-       - to: default
-         via: 10.10.10.254
       nameservers:
         addresses: [ 8.8.8.8, 8.8.4.4 ]
-  vlans:
-    vlan99:
-      id: 99
-      link: end0
-      dhcp4: no
-      addresses:
-       - 192.168.99.13/24
-      dhcp4-overrides:
-        use-routes: false
-        use-dns: false
