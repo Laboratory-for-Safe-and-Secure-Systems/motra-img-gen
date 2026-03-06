@@ -1,0 +1,12 @@
+# METABEGIN
+# X-Env-Layer-Name: hydra
+# X-Env-Layer-Category: tools
+# X-Env-Layer-Desc: Install the password bruteforce/cracking software hydra system wide
+# X-Env-Layer-Requires: 
+# X-Env-VarPrefix: tools
+# X-Env-Layer-Version: 1.0
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - hydra
