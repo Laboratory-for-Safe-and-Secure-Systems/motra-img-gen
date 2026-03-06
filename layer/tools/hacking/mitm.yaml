@@ -1,0 +1,13 @@
+# METABEGIN
+# X-Env-Layer-Name: mitm
+# X-Env-Layer-Category: tools
+# X-Env-Layer-Desc: Install Man In The Middle tools and toolkits for testing
+# X-Env-Layer-Requires: 
+# X-Env-VarPrefix: tools
+# X-Env-Layer-Version: 1.0
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - ettercap-common
+     - bettercap

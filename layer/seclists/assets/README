@@ -1,4 +1,8 @@
+Configuration scripts to install currently used SecLists locally.
+
 To install all seclists use poetry and gitman:
 
-> poetry install
-> poetry run gitman install
+> /opt/poetry/bin/poetry install
+> /opt/poetry/bin/poetry run gitman install
+
+This will install the full set of SecLists in this local directory for tools like hydra or nmap.

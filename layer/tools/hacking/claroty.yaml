@@ -1,0 +1,15 @@
+# METABEGIN
+# X-Env-Layer-Name: claroty
+# X-Env-Layer-Category: tools
+# X-Env-Layer-Desc: Install the fork from claroty-opc framework for testing opc servers
+# X-Env-Layer-Requires: 
+# X-Env-VarPrefix: tools
+# X-Env-Layer-Version: 1.0
+# METAEND
+---
+ mmdebstrap:
+   customize-hooks:
+     - |-
+        set -u
+        chroot $1 mkdir /opt/claroty
+        chroot $1 git clone https://github.com/Frozenbitz/opcua-exploit-framework.git /opt/claroty

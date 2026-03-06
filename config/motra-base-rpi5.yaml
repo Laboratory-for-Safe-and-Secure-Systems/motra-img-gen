@@ -30,6 +30,8 @@ layer:
   ssh: openssh-server
   smbus: poehatrpi
   motraBuilder: builder
+  claroty: claroty
+  mitm: mitm 
 
 docker:
   trust_user1: y

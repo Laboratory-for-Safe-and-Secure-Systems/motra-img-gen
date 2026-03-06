@@ -2,7 +2,7 @@
 # X-Env-Layer-Name: motra
 # X-Env-Layer-Category: motra
 # X-Env-Layer-Desc: Installs the default apt packages, required for the tesbed.
-# X-Env-Layer-Requires: rpi-user-credentials,locale-base
+# X-Env-Layer-Requires: rpi-user-credentials,locale-base,perf,hydra,mitm
 # X-Env-VarPrefix: motra
 # X-Env-Layer-Version: 1.0.0
 #
@@ -44,6 +44,7 @@
      - minicom
      - traceroute
      - lrzsz
+     - unzip
    customize-hooks:
      # - chroot $1 tldr --update
      - install -o root -g root -m 0600 ${IGconf_motra_assetdir}/bootstrap/first-boot.service $1/etc/systemd/system/
@@ -54,8 +55,10 @@
      - install -o 1000 -g 1000 -m 0755 ${IGconf_motra_assetdir}/home/* $1/home/${IGconf_device_user1}/
      # mask bluetooth and hdmi per default
      - ln -sf /dev/null $1/etc/systemd/system/bluetooth.service
-     - chroot $1 chown -R 1000:1000 /home/${IGconf_device_user1}/
      - |-
        cat <<- EOF > $1/home/${IGconf_device_user1}/.inputrc
        "\C-h": backward-kill-word
        EOF
+   cleanup-hooks:
+     - chroot $1 chown -R 1000:1000 /opt/
+     - chroot $1 chown -R 1000:1000 /home/${IGconf_device_user1}/

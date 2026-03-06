@@ -1,0 +1,24 @@
+ __       __   ______  ________  _______    ______  
+|  \     /  \ /      \|        \|       \  /      \ 
+| $$\   /  $$|  $$$$$$\\$$$$$$$$| $$$$$$$\|  $$$$$$\
+| $$$\ /  $$$| $$  | $$  | $$   | $$__| $$| $$__| $$
+| $$$$\  $$$$| $$  | $$  | $$   | $$    $$| $$    $$
+| $$\$$ $$ $$| $$  | $$  | $$   | $$$$$$$\| $$$$$$$$
+| $$ \$$$| $$| $$__/ $$  | $$   | $$  | $$| $$  | $$
+| $$  \$ | $$ \$$    $$  | $$   | $$  | $$| $$  | $$
+ \$$      \$$  \$$$$$$    \$$    \$$   \$$ \$$   \$$
+                                                    
+                                                    
+
+MOTRA is a flexible framework for creating testbeds tailored to the user’s needs.
+Its main features are its modularity and extensibility through packaging testbed 
+components as containerized applications. Docker is the containerization solution 
+of choice. 
+
+In order to use the current testbed prototype, configure the device dependencies
+before using MOTRA capture: 
+- download all required SecLists inside /opt/ (poetry install ...)
+- build the container for testing OPC UA servers (docker build -t opc .)
+- configure sliver implants
+- build all containers for the testbed using python3 -m container-builder -h
+- install MOTRA capture server/client using pipx 
