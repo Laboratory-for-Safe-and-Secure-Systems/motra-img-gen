@@ -1,4 +1,4 @@
 #!/bin/bash
 
-SESSION_ID=$(sliver-client --rc /opt/sliver/active_sessions.sliver | tail -n +2 | awk '$1 != "ID" && $1 !~ /^=+$/ && NF > 0 {print $1}')
+SESSION_ID=$(sliver --rc /opt/sliver/active_sessions.sliver | tail -n +2 | awk '$1 != "ID" && $1 !~ /^=+$/ && NF > 0 {print $1}')
 sliver implant --use $SESSION_ID info
