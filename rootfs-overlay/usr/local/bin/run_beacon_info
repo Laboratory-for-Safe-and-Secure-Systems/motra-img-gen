@@ -1,0 +1,8 @@
+#!/bin/bash
+
+BEACON_ID=$(sliver --rc active_beacons.sliver | tail -n +2 | awk '$1 != "ID" && $1 !~ /^=+$/ && NF > 0 {print $1}')
+#echo $BEACON_ID
+
+# create a template file and run the payloads "info" and "exex"
+sed "s/PLACEHOLDER_ID/$BEACON_ID/g" /opt/sliver/monitor_beacon_template.sliver > monitor_beacon.sliver
+sliver --rc monitor_beacon.sliver

@@ -1,0 +1,9 @@
+profiles new --mtls 10.10.100.81 --os linux --arch arm64  arm64_session
+profiles new beacon --mtls 10.10.100.81 --os linux --arch arm64  arm64_beacon
+
+profiles generate arm64_session --save ARM64_SESSION --name ARM64_SESSION
+profiles generate arm64_beacon --save ARM64_BEACON --name ARM64_BEACON
+
+mtls 
+
+exit

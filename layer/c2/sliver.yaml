@@ -1,0 +1,29 @@
+# METABEGIN
+# X-Env-Layer-Name: sliver
+# X-Env-Layer-Category: c2
+# X-Env-Layer-Desc: Install the command and control framework sliver for pentesting
+# X-Env-Layer-Requires: systemd-min
+# X-Env-VarPrefix: c2
+# X-Env-Layer-Version: 1.0
+#
+# X-Env-Var-assetdir: ${DIRECTORY}/assets
+# X-Env-Var-assetdir-Desc: Layer specific asset directory
+# X-Env-Var-assetdir-Required: n
+# X-Env-Var-assetdir-Valid: string
+# X-Env-Var-assetdir-Set: y
+# METAEND
+---
+ mmdebstrap:
+   packages:
+     - wget 
+   customize-hooks:
+     - |-
+        set -u
+        chroot $1 mkdir /opt/sliver
+        chroot $1 wget -O /opt/sliver/sliver -q --show-progress https://github.com/BishopFox/sliver/releases/download/v1.7.3/sliver-client_linux-arm64
+        chroot $1 wget -O /root/sliver-server -q --show-progress https://github.com/BishopFox/sliver/releases/download/v1.7.3/sliver-server_linux-arm64
+        install -m 0755 -o root -g root ${IGconf_c2_assetdir}/sliver.service ${1}/etc/systemd/system/
+        chroot $1 ln --symbolic /opt/sliver/sliver /usr/local/bin/sliver
+        chroot $1 chmod 744 /root/sliver-server
+        chroot $1 chmod 777 /opt/sliver/sliver
+        chroot $1 chmod 777 /usr/local/bin/sliver

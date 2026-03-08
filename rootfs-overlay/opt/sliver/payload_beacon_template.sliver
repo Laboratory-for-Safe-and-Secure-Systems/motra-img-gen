@@ -1,0 +1,5 @@
+use PLACEHOLDER_ID
+execute netstat -tulpn 
+execute printenv
+execute systemctl 
+exit

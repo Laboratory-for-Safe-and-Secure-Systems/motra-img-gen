@@ -45,6 +45,7 @@
      - traceroute
      - lrzsz
      - unzip
+     - ntpsec-ntpdate
    customize-hooks:
      # - chroot $1 tldr --update
      - install -o root -g root -m 0600 ${IGconf_motra_assetdir}/bootstrap/first-boot.service $1/etc/systemd/system/

@@ -1,0 +1,11 @@
+#!/bin/bash
+
+# kill the last active beacon
+tmux new-session -d -s my_sliver_session 'sliver'
+sleep 1
+tmux send-keys -t my_sliver_session "beacons rm" Enter
+sleep 1
+tmux send-keys -t my_sliver_session Enter
+
+# remove all tmux sessions
+tmux kill-server

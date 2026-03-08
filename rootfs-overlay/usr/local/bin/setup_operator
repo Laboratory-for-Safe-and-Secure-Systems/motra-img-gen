@@ -1,0 +1,6 @@
+#!/bin/bash
+
+sudo /root/sliver-server operator --name motra-attack --lhost localhost --save . --permissions all
+
+# update permissions 
+sudo chown 1000:1000 *.cfg
