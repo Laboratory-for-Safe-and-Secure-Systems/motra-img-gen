@@ -1,0 +1,358 @@
+2026-02-27T21:23:06.293Z [info] FUXA V.1.3.0-2710
+2026-02-27T21:23:06.295Z [info] daqstorage: init successful!
+2026-02-27T21:23:06.344Z [info] api: init successful!
+2026-02-27T21:23:06.345Z [info] plugin-installed ads-client 2.1.0
+2026-02-27T21:23:06.345Z [info] plugin-installed node-opcua 2.149.0
+2026-02-27T21:23:06.345Z [info] plugin-installed modbus-serial 8.0.19
+2026-02-27T21:23:06.346Z [info] plugin-installed node-bacnet 0.2.4
+2026-02-27T21:23:06.346Z [info] plugin-installed odbc 2.4.9
+2026-02-27T21:23:06.346Z [info] plugin-installed node-red 4.1.1
+2026-02-27T21:23:06.346Z [info] runtime init plugins successful!
+2026-02-27T21:23:06.346Z [info] currentstorage.connected-to /usr/src/app/FUXA/server/_db/currentTagReadings.db database
+2026-02-27T21:23:06.346Z [info] apiKeysStorage.connected /usr/src/app/FUXA/server/_appdata/apikeys.fuxap.db database
+2026-02-27T21:23:06.347Z [info] usrstorage.connected /usr/src/app/FUXA/server/_appdata/users.fuxap.db database
+2026-02-27T21:23:06.347Z [info] prjstorage.connected-to /usr/src/app/FUXA/server/_appdata/project.fuxap.db database
+2026-02-27T21:23:06.364Z [info] currentstorage init successful!
+2026-02-27T21:23:06.365Z [info] apikeys.apiKeysStorage-init successful!
+2026-02-27T21:23:06.365Z [info] runtime init apiKeys successful!
+2026-02-27T21:23:06.373Z [info] runtime init scheduler services successful!
+2026-02-27T21:23:06.374Z [info] users.usrstorage-init successful!
+2026-02-27T21:23:06.436Z [info] project.prjstorage-init-successful!
+2026-02-27T21:23:06.444Z [info] users.usrstorage-set-default successful!
+2026-02-27T21:23:06.445Z [info] runtime init users successful!
+2026-02-27T21:23:06.450Z [info] project.prjstorage-set-default-successful!
+2026-02-27T21:23:06.450Z [info] runtime init project successful!
+2026-02-27T21:23:06.450Z [info] FUXA init in  162ms.
+2026-02-27T21:23:06.454Z [info] daqstorage reset!
+2026-02-27T21:23:06.454Z [info] alarms check start
+2026-02-27T21:23:06.454Z [info] notificator check start
+2026-02-27T21:23:06.454Z [info] scripts.start-checkstatus
+2026-02-27T21:23:06.454Z [info] jobs check start
+2026-02-27T21:23:06.455Z [info] FUXA started!
+2026-02-27T21:23:06.456Z [info] WebServer is running http://127.0.0.1:1881/
+2026-02-27T21:23:07.458Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-02-27T21:23:07.483Z [info] alarms.alarmstorage-init-successful!
+2026-02-27T21:23:34.054Z [info] socket.io client connected nnlG2CzaoRmpBQNuAAAC
+2026-02-27T21:23:58.727Z [info] socket.io client connected OgvASp8QnLE4zQeyAAAF
+2026-02-27T21:24:47.090Z [info] 'FUXA Server' data loaded (0)
+2026-02-27T21:24:47.090Z [info] 'FUXA Server' created
+2026-02-27T21:24:47.093Z [info] 'FUXA Server' start
+2026-02-27T21:24:47.096Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162447.db' database
+2026-02-27T21:24:47.096Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-02-27T21:24:47.096Z [info] 'FUXA Server' restored 0/0 values
+2026-02-27T21:24:47.103Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-02-27T21:24:47.104Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162447.db' database
+2026-02-27T21:24:47.104Z [info] daqstorage.load-map successful! '0'
+2026-02-27T21:25:25.899Z [info] 'FUXA Server' stop
+2026-02-27T21:25:25.900Z [info] 'FUXA Server' exist
+2026-02-27T21:25:25.900Z [info] 'FUXA Server' data loaded (1)
+2026-02-27T21:25:25.900Z [info] 'FUXA Server' start
+2026-02-27T21:25:25.901Z [info] 'FUXA Server' restored 0/0 values
+2026-02-27T21:25:26.342Z [info] 'opc test' data loaded (0)
+2026-02-27T21:25:26.342Z [info] 'opc test' created
+2026-02-27T21:25:26.342Z [info] 'opc test' start
+2026-02-27T21:25:26.343Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162526.db' database
+2026-02-27T21:25:26.344Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-02-27T21:25:26.354Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162526.db' database
+2026-02-27T21:25:26.354Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-02-27T21:25:26.358Z [info] daqstorage.load-map successful! 'd_fcc4eb4b-63db4390'
+2026-02-27T21:25:26.479Z [info] 'opc test' connection
+2026-02-27T21:25:26.494Z [info] 'opc test' connected!
+2026-02-27T21:25:26.496Z [info] 'opc test' restored 0/0 values
+2026-02-27T21:25:26.506Z [info] 'opc test' subscription created!
+2026-02-27T21:26:51.271Z [info] 'opc test' stop
+2026-02-27T21:26:51.302Z [warn] 'opc test' Warning => Session closed
+2026-02-27T21:26:51.315Z [info] 'opc test' exist
+2026-02-27T21:26:51.316Z [info] 'opc test' data loaded (3)
+2026-02-27T21:26:51.316Z [info] 'opc test' start
+2026-02-27T21:26:51.331Z [info] 'opc test' connection
+2026-02-27T21:26:51.348Z [info] 'opc test' connected!
+2026-02-27T21:26:51.350Z [info] 'opc test' restored 0/0 values
+2026-02-27T21:26:51.357Z [info] 'opc test' subscription created!
+2026-02-27T21:27:11.075Z [info] 'opc test' stop
+2026-02-27T21:27:11.093Z [warn] 'opc test' Warning => Session closed
+2026-02-27T21:27:11.095Z [info] 'opc test' exist
+2026-02-27T21:27:11.095Z [info] 'opc test' data loaded (2)
+2026-02-27T21:27:11.095Z [info] 'opc test' start
+2026-02-27T21:27:11.100Z [info] 'opc test' connection
+2026-02-27T21:27:11.115Z [info] 'opc test' connected!
+2026-02-27T21:27:11.116Z [info] 'opc test' restored 0/0 values
+2026-02-27T21:27:11.123Z [info] 'opc test' subscription created!
+2026-02-27T21:28:06.838Z [info] project.prjstorage.set-project successfull!
+2026-02-27T21:28:06.840Z [info] 'FUXA Server' stop
+2026-02-27T21:28:06.841Z [info] 'opc test' stop
+2026-02-27T21:28:06.843Z [info] alarms.stop-checkstatus!
+2026-02-27T21:28:06.843Z [info] notificator.stop-checkstatus!
+2026-02-27T21:28:06.844Z [info] scripts.stop-checkstatus!
+2026-02-27T21:28:06.844Z [info] jobs.stop-checkstatus!
+2026-02-27T21:28:06.846Z [info] runtime.update-project: stopped!
+2026-02-27T21:28:06.852Z [warn] 'opc test' Warning => Session closed
+2026-02-27T21:28:06.855Z [info] daqstorage.closed successful! '0'
+2026-02-27T21:28:06.855Z [info] daqstorage.closed successful! 'd_fcc4eb4b-63db4390'
+2026-02-27T21:28:06.855Z [info] daqstorage reset!
+2026-02-27T21:28:06.856Z [info] 'FUXA Server' data loaded (1)
+2026-02-27T21:28:06.856Z [info] 'FUXA Server' created
+2026-02-27T21:28:06.858Z [info] 'opc test' data loaded (2)
+2026-02-27T21:28:06.858Z [info] 'opc test' created
+2026-02-27T21:28:06.859Z [info] 'FUXA Server' start
+2026-02-27T21:28:06.859Z [info] 'opc test' start
+2026-02-27T21:28:06.860Z [info] alarms check start
+2026-02-27T21:28:06.860Z [info] notificator check start
+2026-02-27T21:28:06.860Z [info] scripts.start-checkstatus
+2026-02-27T21:28:06.860Z [info] jobs check start
+2026-02-27T21:28:06.860Z [info] runtime.update-project: restart!
+2026-02-27T21:28:06.861Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162447.db' database
+2026-02-27T21:28:06.862Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-02-27T21:28:06.862Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162806.db' database
+2026-02-27T21:28:06.862Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162526.db' database
+2026-02-27T21:28:06.862Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162806.db' database
+2026-02-27T21:28:06.862Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-02-27T21:28:06.864Z [info] 'FUXA Server' restored 0/0 values
+2026-02-27T21:28:06.864Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162447.db'
+2026-02-27T21:28:06.865Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-02-27T21:28:06.865Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-02-27T21:28:06.866Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162526.db'
+2026-02-27T21:28:06.868Z [info] daqstorage.load-map successful! '0'
+2026-02-27T21:28:06.869Z [info] daqstorage.load-map successful! 'd_fcc4eb4b-63db4390'
+2026-02-27T21:28:06.869Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162447.db' database deleted!
+2026-02-27T21:28:06.869Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162526.db' database deleted!
+2026-02-27T21:28:06.871Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162806.db' database
+2026-02-27T21:28:06.875Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162806.db' database
+2026-02-27T21:28:06.879Z [info] 'opc test' connection
+2026-02-27T21:28:06.895Z [info] 'opc test' connected!
+2026-02-27T21:28:06.896Z [info] 'opc test' restored 0/0 values
+2026-02-27T21:28:06.903Z [info] 'opc test' subscription created!
+2026-02-27T21:28:07.862Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-02-27T21:28:07.863Z [info] alarms.alarmstorage-init-successful!
+2026-02-27T21:41:15.574Z [info] 'opc test' stop
+2026-02-27T21:41:15.582Z [warn] 'opc test' Warning => Session closed
+2026-02-27T21:41:15.587Z [info] 'opc test' exist
+2026-02-27T21:41:15.587Z [info] 'opc test' data loaded (3)
+2026-02-27T21:41:15.587Z [info] 'opc test' start
+2026-02-27T21:41:15.599Z [info] 'opc test' connection
+2026-02-27T21:41:15.616Z [info] 'opc test' connected!
+2026-02-27T21:41:15.620Z [info] 'opc test' restored 0/0 values
+2026-02-27T21:41:15.624Z [info] 'opc test' subscription created!
+2026-02-27T21:42:08.170Z [info] 'opc test' stop
+2026-02-27T21:42:08.183Z [warn] 'opc test' Warning => Session closed
+2026-02-27T21:42:08.185Z [info] 'opc test' exist
+2026-02-27T21:42:08.185Z [info] 'opc test' data loaded (5)
+2026-02-27T21:42:08.185Z [info] 'opc test' start
+2026-02-27T21:42:08.200Z [info] 'opc test' connection
+2026-02-27T21:42:08.215Z [info] 'opc test' connected!
+2026-02-27T21:42:08.216Z [info] 'opc test' restored 0/0 values
+2026-02-27T21:42:08.229Z [info] 'opc test' subscription created!
+2026-02-27T21:45:12.717Z [info] socket.io client connected 3Ekn-EIgi5s4pcvwAAAI
+2026-02-27T21:56:55.539Z [info] 'FUXA Server' stop
+2026-02-27T21:56:55.540Z [info] 'FUXA Server' exist
+2026-02-27T21:56:55.541Z [info] 'FUXA Server' data loaded (2)
+2026-02-27T21:56:55.541Z [info] 'FUXA Server' start
+2026-02-27T21:56:55.545Z [info] 'FUXA Server' restored 0/0 values
+2026-02-27T21:57:03.678Z [info] 'FUXA Server' stop
+2026-02-27T21:57:03.679Z [info] 'FUXA Server' exist
+2026-02-27T21:57:03.679Z [info] 'FUXA Server' data loaded (3)
+2026-02-27T21:57:03.679Z [info] 'FUXA Server' start
+2026-02-27T21:57:03.680Z [info] 'FUXA Server' restored 0/0 values
+2026-02-27T21:57:06.537Z [info] project.prjstorage.set-project successfull!
+2026-02-27T21:57:06.538Z [info] 'FUXA Server' stop
+2026-02-27T21:57:06.538Z [info] 'opc test' stop
+2026-02-27T21:57:06.540Z [info] alarms.stop-checkstatus!
+2026-02-27T21:57:06.540Z [info] notificator.stop-checkstatus!
+2026-02-27T21:57:06.540Z [info] scripts.stop-checkstatus!
+2026-02-27T21:57:06.540Z [info] jobs.stop-checkstatus!
+2026-02-27T21:57:06.540Z [info] runtime.update-project: stopped!
+2026-02-27T21:57:06.548Z [info] daqstorage.closed successful! '0'
+2026-02-27T21:57:06.548Z [info] daqstorage.closed successful! 'd_fcc4eb4b-63db4390'
+2026-02-27T21:57:06.548Z [info] daqstorage reset!
+2026-02-27T21:57:06.549Z [info] 'FUXA Server' data loaded (3)
+2026-02-27T21:57:06.549Z [info] 'FUXA Server' created
+2026-02-27T21:57:06.552Z [info] 'opc test' data loaded (5)
+2026-02-27T21:57:06.552Z [info] 'opc test' created
+2026-02-27T21:57:06.553Z [info] 'FUXA Server' start
+2026-02-27T21:57:06.553Z [info] 'opc test' start
+2026-02-27T21:57:06.554Z [info] alarms check start
+2026-02-27T21:57:06.554Z [info] notificator check start
+2026-02-27T21:57:06.554Z [info] scripts.start-checkstatus
+2026-02-27T21:57:06.554Z [info] jobs check start
+2026-02-27T21:57:06.554Z [info] runtime.update-project: restart!
+2026-02-27T21:57:06.554Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260227165706.db' database
+2026-02-27T21:57:06.554Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162806.db' database
+2026-02-27T21:57:06.554Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-02-27T21:57:06.554Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227165706.db' database
+2026-02-27T21:57:06.554Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162806.db' database
+2026-02-27T21:57:06.555Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-02-27T21:57:06.555Z [warn] 'opc test' Warning => Session closed
+2026-02-27T21:57:06.557Z [info] 'FUXA Server' restored 0/0 values
+2026-02-27T21:57:06.557Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162806.db'
+2026-02-27T21:57:06.557Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-02-27T21:57:06.559Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162806.db'
+2026-02-27T21:57:06.559Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-02-27T21:57:06.560Z [info] daqstorage.load-map successful! '0'
+2026-02-27T21:57:06.562Z [info] daqstorage.load-map successful! 'd_fcc4eb4b-63db4390'
+2026-02-27T21:57:06.562Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260227162806.db' database deleted!
+2026-02-27T21:57:06.562Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227165706.db' database
+2026-02-27T21:57:06.562Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260227165706.db' database
+2026-02-27T21:57:06.562Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227162806.db' database deleted!
+2026-02-27T21:57:06.582Z [info] 'opc test' connection
+2026-02-27T21:57:06.596Z [info] 'opc test' connected!
+2026-02-27T21:57:06.597Z [info] 'opc test' restored 0/0 values
+2026-02-27T21:57:06.604Z [info] 'opc test' subscription created!
+2026-02-27T21:57:07.557Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-02-27T21:57:07.558Z [info] alarms.alarmstorage-init-successful!
+2026-02-28T14:36:31.973Z [info] FUXA V.1.3.0-2710
+2026-02-28T14:36:31.975Z [info] daqstorage: init successful!
+2026-02-28T14:36:32.047Z [info] api: init successful!
+2026-02-28T14:36:32.049Z [info] plugin-installed ads-client 2.1.0
+2026-02-28T14:36:32.049Z [info] plugin-installed node-opcua 2.149.0
+2026-02-28T14:36:32.049Z [info] plugin-installed modbus-serial 8.0.19
+2026-02-28T14:36:32.049Z [info] plugin-installed node-bacnet 0.2.4
+2026-02-28T14:36:32.049Z [info] plugin-installed odbc 2.4.9
+2026-02-28T14:36:32.049Z [info] plugin-installed node-red 4.1.1
+2026-02-28T14:36:32.050Z [info] runtime init plugins successful!
+2026-02-28T14:36:32.050Z [info] currentstorage.connected-to /usr/src/app/FUXA/server/_db/currentTagReadings.db database
+2026-02-28T14:36:32.050Z [info] apiKeysStorage.connected /usr/src/app/FUXA/server/_appdata/apikeys.fuxap.db database
+2026-02-28T14:36:32.051Z [info] prjstorage.connected-to /usr/src/app/FUXA/server/_appdata/project.fuxap.db database
+2026-02-28T14:36:32.051Z [info] usrstorage.connected /usr/src/app/FUXA/server/_appdata/users.fuxap.db database
+2026-02-28T14:36:32.052Z [info] currentstorage init successful!
+2026-02-28T14:36:32.052Z [info] apikeys.apiKeysStorage-init successful!
+2026-02-28T14:36:32.052Z [info] runtime init apiKeys successful!
+2026-02-28T14:36:32.052Z [info] project.prjstorage-init-successful!
+2026-02-28T14:36:32.052Z [info] runtime init project successful!
+2026-02-28T14:36:32.053Z [info] runtime init scheduler services successful!
+2026-02-28T14:36:32.053Z [info] users.usrstorage-init successful!
+2026-02-28T14:36:32.053Z [info] runtime init users successful!
+2026-02-28T14:36:32.054Z [info] FUXA init in  89ms.
+2026-02-28T14:36:32.057Z [info] daqstorage reset!
+2026-02-28T14:36:32.057Z [info] 'FUXA Server' data loaded (3)
+2026-02-28T14:36:32.058Z [info] 'FUXA Server' created
+2026-02-28T14:36:32.482Z [info] 'opc test' data loaded (5)
+2026-02-28T14:36:32.482Z [info] 'opc test' created
+2026-02-28T14:36:32.483Z [info] 'FUXA Server' start
+2026-02-28T14:36:32.483Z [info] 'opc test' start
+2026-02-28T14:36:32.483Z [info] alarms check start
+2026-02-28T14:36:32.483Z [info] notificator check start
+2026-02-28T14:36:32.483Z [info] scripts.start-checkstatus
+2026-02-28T14:36:32.483Z [info] jobs check start
+2026-02-28T14:36:32.485Z [info] FUXA started!
+2026-02-28T14:36:32.486Z [info] WebServer is running http://127.0.0.1:1881/
+2026-02-28T14:36:32.487Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260228093632.db' database
+2026-02-28T14:36:32.487Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260227165706.db' database
+2026-02-28T14:36:32.487Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-02-28T14:36:32.487Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260228093632.db' database
+2026-02-28T14:36:32.487Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227165706.db' database
+2026-02-28T14:36:32.487Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-02-28T14:36:32.489Z [info] 'FUXA Server' restored 0/0 values
+2026-02-28T14:36:32.489Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260227165706.db'
+2026-02-28T14:36:32.489Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-02-28T14:36:32.490Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227165706.db'
+2026-02-28T14:36:32.490Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-02-28T14:36:32.490Z [info] daqstorage.load-map successful! '0'
+2026-02-28T14:36:32.491Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260227165706.db' database deleted!
+2026-02-28T14:36:32.491Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260227165706.db' database deleted!
+2026-02-28T14:36:32.491Z [info] daqstorage.load-map successful! 'd_fcc4eb4b-63db4390'
+2026-02-28T14:36:32.498Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260228093632.db' database
+2026-02-28T14:36:32.499Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260228093632.db' database
+2026-02-28T14:36:32.746Z [info] 'opc test' connection
+2026-02-28T14:36:32.762Z [info] 'opc test' connected!
+2026-02-28T14:36:32.764Z [info] 'opc test' restored 0/0 values
+2026-02-28T14:36:32.772Z [info] 'opc test' subscription created!
+2026-02-28T14:36:33.489Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-02-28T14:36:33.490Z [info] alarms.alarmstorage-init-successful!
+2026-02-28T14:36:43.769Z [info] socket.io client connected qO6kyxDzMOUI-V_pAAAC
+2026-02-28T14:44:04.610Z [error] 'opc test' connection lost!
+2026-02-28T14:44:04.611Z [warn] 'opc test' Warning => Session closed
+2026-02-28T14:44:04.950Z [error] 'ns=1;i=140' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:04.950Z [error] 'ns=1;i=104' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:04.951Z [error] 'ns=1;i=139' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:04.951Z [error] 'ns=1;i=118' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:04.951Z [error] 'ns=1;i=119' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.950Z [error] 'ns=1;i=140' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.951Z [error] 'ns=1;i=104' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.951Z [error] 'ns=1;i=139' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.952Z [error] 'ns=1;i=118' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.952Z [error] 'ns=1;i=119' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=140' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=104' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=139' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=118' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=119' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:12.529Z [error] 'opc test' retry to connect! 0
+2026-02-28T14:44:12.529Z [error] 'opc test' retry to connect! 0
+2026-02-28T14:44:12.541Z [error] 'opc test' connect failure! Error: The connection cannot be established with server opc.tcp://0.0.0.0:4840 .
+Please check that the server is up and running or your network configuration.
+Err = (connect ECONNREFUSED 0.0.0.0:4840)
+2026-02-28T14:44:12.541Z [error] 'opc test' try to connect error! Error: The connection cannot be established with server opc.tcp://0.0.0.0:4840 .
+Please check that the server is up and running or your network configuration.
+Err = (connect ECONNREFUSED 0.0.0.0:4840)
+2026-02-28T14:44:12.541Z [error] 'opc test' connect error! undefined (0)
+2026-02-28T14:44:17.534Z [info] 'opc test' connection
+2026-02-28T14:44:17.578Z [info] 'opc test' connected!
+2026-02-28T14:44:17.579Z [info] 'opc test' restored 0/0 values
+2026-02-28T14:44:17.595Z [info] 'opc test' subscription created!
+2026-02-28T16:31:31.346Z [info] socket.io client connected nBac87WOrF4QSamzAAAF
+2026-03-01T18:31:34.595Z [info] socket.io client connected fX7WXvVB6OIT3-Z4AAAH
+2026-03-06T07:53:40.064Z [info] daqstorage.checkRetention processed
+2026-03-08T10:08:18.539Z [info] 'opc test' session keepalive
+2026-03-09T07:39:31.903Z [info] 'opc test' session keepalive
+2026-03-09T20:35:09.284Z [info] socket.io client connected x6NaT70j6bgxbgQ0AAAK
+2026-03-09T20:40:38.071Z [info] FUXA V.1.3.0-2710
+2026-03-09T20:40:38.073Z [info] daqstorage: init successful!
+2026-03-09T20:40:38.188Z [info] api: init successful!
+2026-03-09T20:40:38.189Z [info] plugin-installed ads-client 2.1.0
+2026-03-09T20:40:38.189Z [info] plugin-installed node-opcua 2.149.0
+2026-03-09T20:40:38.190Z [info] plugin-installed modbus-serial 8.0.19
+2026-03-09T20:40:38.190Z [info] plugin-installed node-bacnet 0.2.4
+2026-03-09T20:40:38.190Z [info] plugin-installed odbc 2.4.9
+2026-03-09T20:40:38.190Z [info] plugin-installed node-red 4.1.1
+2026-03-09T20:40:38.190Z [info] runtime init plugins successful!
+2026-03-09T20:40:38.190Z [info] currentstorage.connected-to /usr/src/app/FUXA/server/_db/currentTagReadings.db database
+2026-03-09T20:40:38.191Z [info] apiKeysStorage.connected /usr/src/app/FUXA/server/_appdata/apikeys.fuxap.db database
+2026-03-09T20:40:38.191Z [info] usrstorage.connected /usr/src/app/FUXA/server/_appdata/users.fuxap.db database
+2026-03-09T20:40:38.191Z [info] prjstorage.connected-to /usr/src/app/FUXA/server/_appdata/project.fuxap.db database
+2026-03-09T20:40:38.192Z [info] currentstorage init successful!
+2026-03-09T20:40:38.192Z [info] apikeys.apiKeysStorage-init successful!
+2026-03-09T20:40:38.192Z [info] runtime init apiKeys successful!
+2026-03-09T20:40:38.192Z [info] project.prjstorage-init-successful!
+2026-03-09T20:40:38.192Z [info] runtime init project successful!
+2026-03-09T20:40:38.193Z [info] runtime init scheduler services successful!
+2026-03-09T20:40:38.193Z [info] users.usrstorage-init successful!
+2026-03-09T20:40:38.193Z [info] runtime init users successful!
+2026-03-09T20:40:38.193Z [info] FUXA init in  128ms.
+2026-03-09T20:40:38.196Z [info] daqstorage reset!
+2026-03-09T20:40:38.197Z [info] 'FUXA Server' data loaded (3)
+2026-03-09T20:40:38.197Z [info] 'FUXA Server' created
+2026-03-09T20:40:38.660Z [info] 'opc test' data loaded (5)
+2026-03-09T20:40:38.660Z [info] 'opc test' created
+2026-03-09T20:40:38.660Z [info] 'FUXA Server' start
+2026-03-09T20:40:38.660Z [info] 'opc test' start
+2026-03-09T20:40:38.661Z [info] alarms check start
+2026-03-09T20:40:38.661Z [info] notificator check start
+2026-03-09T20:40:38.661Z [info] scripts.start-checkstatus
+2026-03-09T20:40:38.661Z [info] jobs check start
+2026-03-09T20:40:38.662Z [info] FUXA started!
+2026-03-09T20:40:38.664Z [info] WebServer is running http://127.0.0.1:1881/
+2026-03-09T20:40:38.664Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260228093632.db' database
+2026-03-09T20:40:38.664Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260309214038.db' database
+2026-03-09T20:40:38.664Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-03-09T20:40:38.664Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260309214038.db' database
+2026-03-09T20:40:38.665Z [info] daqstorage.bind-daq-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-03-09T20:40:38.665Z [info] daqstorage.bind-daq-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260228093632.db' database
+2026-03-09T20:40:38.667Z [info] 'FUXA Server' restored 0/0 values
+2026-03-09T20:40:38.667Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260228093632.db'
+2026-03-09T20:40:38.667Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_0.db' database
+2026-03-09T20:40:38.668Z [info] daqstorage.connected-to-map '/usr/src/app/FUXA/server/_db/daq-map_d_fcc4eb4b-63db4390.db' database
+2026-03-09T20:40:38.668Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260228093632.db'
+2026-03-09T20:40:38.668Z [info] daqstorage.load-map successful! '0'
+2026-03-09T20:40:38.668Z [info] daqstorage.load-map successful! 'd_fcc4eb4b-63db4390'
+2026-03-09T20:40:38.669Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_0_20260228093632.db' database deleted!
+2026-03-09T20:40:38.669Z [info] daqstorage.check-to-archive-db-file '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260228093632.db' database deleted!
+2026-03-09T20:40:38.672Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_d_fcc4eb4b-63db4390_20260309214038.db' database
+2026-03-09T20:40:38.679Z [info] daqstorage.connected-to-data '/usr/src/app/FUXA/server/_db/daq-data_0_20260309214038.db' database
+2026-03-09T20:40:38.901Z [info] 'opc test' connection
+2026-03-09T20:40:38.956Z [info] 'opc test' connected!
+2026-03-09T20:40:38.958Z [info] 'opc test' restored 0/0 values
+2026-03-09T20:40:38.968Z [info] 'opc test' subscription created!
+2026-03-09T20:40:39.668Z [info] alarmsstorage.connected-to /usr/src/app/FUXA/server/_appdata/alarms.fuxap.db database.
+2026-03-09T20:40:39.669Z [info] alarms.alarmstorage-init-successful!
+2026-03-09T20:40:50.331Z [info] socket.io client connected ELtP1lCMJ5tI4rpNAAAC
+2026-03-09T20:41:23.658Z [info] socket.io client connected znuyBbLrmRs6JU3dAAAF

@@ -1,0 +1,25 @@
+2026-02-28T14:44:04.610Z [error] 'opc test' connection lost!
+2026-02-28T14:44:04.950Z [error] 'ns=1;i=140' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:04.950Z [error] 'ns=1;i=104' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:04.951Z [error] 'ns=1;i=139' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:04.951Z [error] 'ns=1;i=118' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:04.951Z [error] 'ns=1;i=119' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.950Z [error] 'ns=1;i=140' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.951Z [error] 'ns=1;i=104' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.951Z [error] 'ns=1;i=139' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.952Z [error] 'ns=1;i=118' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:05.952Z [error] 'ns=1;i=119' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=140' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=104' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=139' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=118' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:06.950Z [error] 'ns=1;i=119' _startMonitor Error: expecting a valid session here
+2026-02-28T14:44:12.529Z [error] 'opc test' retry to connect! 0
+2026-02-28T14:44:12.529Z [error] 'opc test' retry to connect! 0
+2026-02-28T14:44:12.541Z [error] 'opc test' connect failure! Error: The connection cannot be established with server opc.tcp://0.0.0.0:4840 .
+Please check that the server is up and running or your network configuration.
+Err = (connect ECONNREFUSED 0.0.0.0:4840)
+2026-02-28T14:44:12.541Z [error] 'opc test' try to connect error! Error: The connection cannot be established with server opc.tcp://0.0.0.0:4840 .
+Please check that the server is up and running or your network configuration.
+Err = (connect ECONNREFUSED 0.0.0.0:4840)
+2026-02-28T14:44:12.541Z [error] 'opc test' connect error! undefined (0)
