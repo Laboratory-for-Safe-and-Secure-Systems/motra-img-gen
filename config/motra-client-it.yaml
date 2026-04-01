@@ -19,17 +19,10 @@ image:
 layer:
   base: motra-suite
   default: motra
-  # images: motra-images
-  # setups: motra-setup
-  # playbook: motra-playbook
-  # capture: motra-capture
+  setups: motra-setup
   vlan: motra-vlan
   netplan: motra-netplan
-  # this will add around 16GB:
-  # seclists: seclists
-  # seclists: seclists-lite
   ssh: openssh-server
-  # smbus: poehatrpi
   motraBuilder: builder
 
 docker:

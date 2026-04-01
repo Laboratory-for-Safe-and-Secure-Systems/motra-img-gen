@@ -2,11 +2,11 @@ services:
   plc-server:
     container_name: "plc-server"
     hostname: "plc-server"
-    image: plc-server:latest
+    image: node-server:latest
     pull_policy: build
     healthcheck:
       test: ["CMD-SHELL", "nc -z localhost 4840 || exit 1"]
-      interval: 1m
+      interval: 10s
       timeout: 5s
       retries: 3
     restart: on-failure:5
@@ -20,9 +20,10 @@ services:
         companion_context: ${META}/companion-specifications
         configuration_context: ${META}/server-configuration
     ports:
-      - "4840:4840"
+      - "4842:4840"
     networks:
       - plc-net
+
   plc-historian:
     container_name: "plc-historian"
     hostname: "plc-historian"
@@ -40,7 +41,9 @@ services:
     networks:
       - plc-net
     depends_on:
-      - plc-server
+      plc-server:
+        condition: service_healthy
+
   plc-logic:
     container_name: "plc-logic"
     hostname: "plc-logic"
@@ -50,7 +53,7 @@ services:
     environment:
       - PS_URI=opc.tcp://plc-server:4840
       - LSS_URI=opc.tcp://${WATER_SENSOR_SERVER_IP}:4840
-      - VS_URI=opc.tcp://${VALVE_SERVER_IP}:4840
+      - VS_URI=opc.tcp://${VALVE_SERVER_IP}:4841
     build:
       context: ${REF}opcua/plc-logic/python-opcua-asyncio/latest
       additional_contexts:
@@ -58,7 +61,30 @@ services:
     networks:
       - plc-net
     depends_on:
-      - plc-server
+      plc-server:
+        condition: service_healthy
+
+  forwarder:
+    image: ot_forwarder
+    pull_policy: build
+    depends_on:
+      plc-server:
+        condition: service_healthy
+    networks:
+      - plc-net
+    build:
+      context: "/opt/motra/MOTRA_Setups/dmz-demo"
+      dockerfile_inline: |
+        FROM python:3.14-slim
+        WORKDIR /app
+        RUN apt update && apt install git -y
+        COPY src/requirements.txt .
+        RUN pip install --no-cache-dir -r requirements.txt
+        COPY src/ /app/
+        ENTRYPOINT ["python3"]
+        CMD ["-m" , "cli.main" , "start-forwarder"]
+
+
 networks:
   plc-net:
     name: plc-net

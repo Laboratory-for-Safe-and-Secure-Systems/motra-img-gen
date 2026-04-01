@@ -7,7 +7,7 @@ services:
     pull_policy: build
     healthcheck:
       test: ["CMD-SHELL", "nc -z localhost 4840 || exit 1"]
-      interval: 1m
+      interval: 10s
       timeout: 5s
       retries: 3
     build:
@@ -38,7 +38,8 @@ services:
     networks:
       - levelsensor-net
     depends_on:
-      - levelsensor-server
+      levelsensor-server: 
+        condition: service_healthy
 networks:
   levelsensor-net:
     name: levelsensor-net
